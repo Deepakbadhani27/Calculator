@@ -1,0 +1,42 @@
+<html>
+<head> <title> calculator project </title> 
+<link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+	<div class="calculator">
+	<input type="text" placeholder="0" id="inputbox">
+<div>
+	<button class="operator"> AC </button>
+	<button class="operator" onclick="ct();"> DEL </button>
+	<button class="operator"> % </button>
+	<button class="operator"onclick="setOper('d')"> / </button> 
+</div>
+<div>
+	<button onclick="setData('7')"> 7 </button>
+	<button onclick="setData('8')"> 8 </button>
+	<button onclick="setData('9')"> 9 </button>
+	<button class="operator" onclick="setOper('m')"> * </button>
+	
+</div>
+<div>
+	<button onclick="setData('4')"> 4 </button>
+	<button onclick="setData('5')"> 5 </button>
+	<button onclick="setData('6')"> 6</button>
+	<button class="operator" onclick="setOper('s')"> - </button>
+<div>
+	<button onclick="setData('1')"> 1 </button>
+	<button onclick="setData('2')"> 2 </button>
+	<button onclick="setData('3')"> 3</button>
+	<button class="operator" onclick="setOper('p')"> + </button>
+</div>
+<div>
+	<button> 00 </button>
+	<button> 0 </button>
+	<button> .</button>
+	<button class="equalbtn" onclick="calculation();"> = </button>
+</div>
+</div>
+</div>
+<script src="script.js"> </script>
+</body>
+</html>
